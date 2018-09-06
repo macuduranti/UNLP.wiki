@@ -1,3 +1,22 @@
+El objetivo de esta página es listar los cambios generados y comentar que fue lo que se realizó en cada caso.
+
+## Modificación de la exportación de configuración
+Se buscó cambiar el cartel que aparecía, para darle uso a ambos botones, permitiendo que al clickear aceptar, la configuración se copie al portapapeles.
+* Se modificó la función exportJson, creando un input falso que tome el valor del prompt y lo copie cuando se toca aceptar.
+
+## Bloqueo de clicks al seleccionar elementos de la página
+Se buscó implementar esto para facilitar la selección de elementos, ya que resultaba tedioso al clickear en un link, que se abra otra página.
+* En la función startEdit, se toman todos los elementos de tipo 'a' y se les aplica la función preventDefault en los clicks, evitando que realicen la acción de redirección al clickearlos.
+* En la función stopEdit, se inhabilita lo aplicado anteriormente para que al finalizar la selección de elementos los links vuelvan a funcionar correctamente.
+
+## Modificada la vista de ubicación de elementos
+Se buscó modificar el estilado a la hora de seleccionar elementos para que sea más comprensible. 
+* Por un lado, a la hora de remplazar una ubicación ya asignada:
+  * Se modifica la función markSelected, para permitir que se resalte el fondo y se cambie el cursor al apoyarlo sobre una opción.
+  * Se modifica la función replaceElement, para cerrar el cuadro una vez que se selecciona una ubicación ya asignada.
+* Por el otro, a la hora de elegir una ubicación que no ha sido asignada:
+  * Se modifica la función selectTemplateCommon, para permitir que se cambie el cursor al apoyarlo sobre una opción.
+
 ## Agregado el template de Material Design:
 * Agregado de una nueva adaptación de igual formato que la ya existente llamada celular.
 ```
