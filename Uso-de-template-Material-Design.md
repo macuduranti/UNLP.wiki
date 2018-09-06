@@ -1,4 +1,4 @@
-Para hacer uso del template se debe proceder de manera similar al template llamado "Celular":
+Para hacer uso del template se debe proceder de manera similar que con el template llamado "Celular":
 * Seleccionar la opción "Seleccionar template adaptativo" en el menú del script
 * En la lista de templates elegir "Material Design" y presionar aceptar
 * Seleccionar la opción "Seleccionar elementos de la página" en el menú del script
