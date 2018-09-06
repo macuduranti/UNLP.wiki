@@ -18,6 +18,7 @@ Se buscó modificar el estilado a la hora de seleccionar elementos para que sea 
   * Se modifica la función selectTemplateCommon, para permitir que se cambie el cursor al apoyarlo sobre una opción.
 
 ## Agregado el template de Material Design:
+El mismo se creo a partir de [este template](https://getmdl.io/templates/android-dot-com/index.html). 
 * Agregado de una nueva adaptación de igual formato que la ya existente llamada celular.
 ```
 var pageAdaptationMaterial = {
